@@ -1,0 +1,28 @@
+1:"$Sreact.fragment"
+2:"/dogovor-preview/_next/static/chunks/2t56cbyk1_ife.js"
+3:I[70119,["$2"],"default"]
+4:I[39756,["$2"],"default"]
+5:I[37457,["$2"],"default"]
+6:I[22016,["$2"],""]
+7:I[70119,["$2"],"Logo"]
+e:I[97367,["$2"],"OutletBoundary"]
+f:"$Sreact.suspense"
+12:"ViewportBoundary"
+13:I[97367,["$2"],"$12"]
+14:"MetadataBoundary"
+15:I[97367,["$2"],"$14"]
+:HL["/dogovor-preview/_next/static/chunks/2wksokt1gltyn.css","style"]
+9:X
+c:X
+c:C
+d:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","div",null,{"className":"shell page empty-state","children":[["$","h1",null,{"children":"Страница не найдена"}],["$","p",null,{"children":"Выберите другой договор в каталоге."}],["$","$L6",null,{"className":"button","href":"/templates","children":"В каталог"}]]}],null,["$","$Le",null,{"children":["$","$f",null,{"name":"Next.MetadataOutlet","children":"$@10"}]}]]}],"p":"$@11","v":null,"s":"$9"}}]]
+a:[["children",{"s":"/_not-found","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@b","v":"$c","s":"$9"},"c":"$Qd"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/dogovor-preview/_next/static/chunks/2wksokt1gltyn.css","precedence":"next"}],["$","script","script-0",{"src":"/dogovor-preview/_next/static/chunks/2t56cbyk1_ife.js","async":true}]],["$","html",null,{"lang":"ru","children":["$","body",null,{"children":[["$","$L3",null,{}],["$","main",null,{"children":["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}],"notFound":[["$","div",null,{"className":"shell page empty-state","children":[["$","h1",null,{"children":"Страница не найдена"}],["$","p",null,{"children":"Выберите другой договор в каталоге."}],["$","$L6",null,{"className":"button","href":"/templates","children":"В каталог"}]]}],[]]}]}],["$","footer",null,{"className":"footer","children":[["$","div",null,{"className":"shell footer-top","children":[["$","div",null,{"children":[["$","$L7",null,{}],["$","p",null,{"children":"Бесплатный конструктор документов."}]]}],["$","nav",null,{"aria-label":"Навигация в подвале","children":[["$","$L6",null,{"href":"/templates","children":"Все шаблоны"}],["$","$L6",null,{"href":"/#how","children":"Как это работает"}],["$","$L6",null,{"href":"/#faq","children":"Вопросы и ответы"}]]}]]}],["$","div",null,{"className":"shell footer-bottom","children":[["$","span",null,{"children":["© ",2026," Договор.Онлайн"]}],["$","span",null,{"children":"Демонстрационные проекты документов. Требуется проверка перед использованием."}]]}]]}]]}]}]]}],"p":"$@8","v":null,"s":"$9"},"c":"$Qa"},"h":{"r":["$","$1","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L13",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L15",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$f",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Договор.Онлайн — бесплатный конструктор договоров"}],["$","meta","1",{"name":"description","content":"Выберите шаблон договора, заполните данные и скачайте документ в PDF или Word."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}]]}]}],null]}],null]}],"p":"$@16","v":null,"s":"$9"}},"u":"$@17","b":"qoPAC6PjzRE94QKtQYefg"}
+10:null
+9:300
+17:true
+9:C
+b:"$undefined"
+8:"$undefined"
+16:"$undefined"
+11:"$undefined"

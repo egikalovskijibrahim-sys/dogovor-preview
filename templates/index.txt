@@ -1,0 +1,26 @@
+1:"$Sreact.fragment"
+2:"/dogovor-preview/_next/static/chunks/2t56cbyk1_ife.js"
+3:I[70119,["$2"],"default"]
+4:I[39756,["$2"],"default"]
+5:I[37457,["$2"],"default"]
+6:"/dogovor-preview/_next/static/chunks/1z8ecpazdv8li.js"
+7:I[22016,["$2","$6"],""]
+8:I[70119,["$2"],"Logo"]
+c:I[5014,["$2","$6"],"default"]
+d:I[34087,["$2","$6"],"default"]
+e:I[97367,["$2"],"OutletBoundary"]
+f:"$Sreact.suspense"
+11:"ViewportBoundary"
+12:I[97367,["$2"],"$11"]
+14:"MetadataBoundary"
+15:I[97367,["$2"],"$14"]
+17:I[68027,["$2"],"default",1]
+:HL["/dogovor-preview/_next/static/chunks/2wksokt1gltyn.css","style"]
+a:X
+b:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":[["$","div",null,{"className":"shell page catalog-page","children":[["$","div",null,{"className":"breadcrumb","children":[["$","$L7",null,{"href":"/","children":"Главная"}],["$","$Lc",null,{"ref":"$undefined","icon":{"name":"chevron-right","size":24,"node":[["path",{"d":"m9 18 6-6-6-6","key":"mthhwq"}]]},"className":"$undefined","size":15}],["$","span",null,{"children":"Шаблоны"}]]}],["$","div",null,{"className":"catalog-header","children":[["$","span",null,{"className":"kicker","children":"КАТАЛОГ ДОКУМЕНТОВ"}],["$","h1",null,{"children":["Выберите договор",["$","span",null,{"children":"."}]]}],["$","p",null,{"children":"Найдите подходящий шаблон и заполните форму. Скачивание бесплатно."}]]}],["$","$Ld",null,{}]]}],[["$","script","script-0",{"src":"/dogovor-preview/_next/static/chunks/1z8ecpazdv8li.js","async":true,"nonce":"$undefined"}]],["$","$Le",null,{"children":["$","$f",null,{"name":"Next.MetadataOutlet","children":"$@10"}]}]]}],"p":false,"v":null}}]]
+9:[["children",{"s":"templates","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$a"},"c":"$Qb"}]]
+0:{"P":null,"c":["","templates",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/dogovor-preview/_next/static/chunks/2wksokt1gltyn.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/dogovor-preview/_next/static/chunks/2t56cbyk1_ife.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"ru","children":["$","body",null,{"children":[["$","$L3",null,{}],["$","main",null,{"children":["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"shell page empty-state","children":[["$","h1",null,{"children":"Страница не найдена"}],["$","p",null,{"children":"Выберите другой договор в каталоге."}],["$","$L7",null,{"className":"button","href":"/templates","children":"В каталог"}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","footer",null,{"className":"footer","children":[["$","div",null,{"className":"shell footer-top","children":[["$","div",null,{"children":[["$","$L8",null,{}],["$","p",null,{"children":"Бесплатный конструктор документов."}]]}],["$","nav",null,{"aria-label":"Навигация в подвале","children":[["$","$L7",null,{"href":"/templates","children":"Все шаблоны"}],["$","$L7",null,{"href":"/#how","children":"Как это работает"}],["$","$L7",null,{"href":"/#faq","children":"Вопросы и ответы"}]]}]]}],["$","div",null,{"className":"shell footer-bottom","children":[["$","span",null,{"children":["© ",2026," Договор.Онлайн"]}],["$","span",null,{"children":"Демонстрационные проекты документов. Требуется проверка перед использованием."}]]}]]}]]}]}]]}],"p":false,"v":null},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[null,["$","$L12",null,{"children":"$L13"}],["$","$L15",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$f",null,{"name":"Next.Metadata","children":"$L16"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$17",[["$","link","0",{"rel":"stylesheet","href":"/dogovor-preview/_next/static/chunks/2wksokt1gltyn.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"qoPAC6PjzRE94QKtQYefg"}
+a:C
+13:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+10:null
+16:[["$","title","0",{"children":"Каталог договоров | Договор.Онлайн"}],["$","meta","1",{"name":"description","content":"Бесплатные демонстрационные шаблоны договоров. Поиск, категории и заполнение онлайн."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"/templates"}]]
